@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClearRead | اقرأ على راحتك</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><nav><b dir="ltr">ClearRead</b><a href="https://github.com/mhmdeleikish/ClearRead">الكود على GitHub ↗</a></nav>
+<header><h1>اقرأ على راحتك</h1><p>كبّر النص، غيّر التباين، وركّز على فقرة واحدة في كل مرة.</p></header><div id="warning" role="status"></div>
+<section><aside><label>الصق نصاً بالعربي أو الإنجليزي<textarea dir="auto" rows="5" maxlength="50000" id="source"></textarea></label>
+<label>حجم الخط <output id="size"></output><input type="range" id="font" min="18" max="52"></label>
+<label>التباين<select id="theme"><option value="paper">ورق دافئ</option><option value="night">غامق</option><option value="high">تباين مرتفع</option></select></label>
+<label>طريقة القراءة<select id="mode"><option value="one">فقرة واحدة</option><option value="all">النص الكامل</option></select></label>
+<small>افصل الفقرات بسطر جديد.</small><div id="msg" role="alert"></div></aside><article><div id="view" aria-live="polite"></div>
+<div class="tools"><button class="secondary" id="print">طباعة / PDF</button><button class="secondary" id="clear">مسح البيانات</button><button class="secondary" id="demo">تحميل المثال</button></div></article></section>
+<footer><span>بيانات تجريبية عند أول زيارة · يتم الحفظ في هذا المتصفح فقط</span><b dir="ltr">ClearRead / 1.0</b></footer></main></body></html>
